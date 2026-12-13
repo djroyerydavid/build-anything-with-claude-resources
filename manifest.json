@@ -1,0 +1,104 @@
+[
+  {
+    "chapter": 6,
+    "file": "Chapter_06_Finish_List.zip",
+    "bytes": 2377,
+    "sha256": "e25f9299465523317de31ec65312208b27673e165cd80f9cdd49e5bcc9884517"
+  },
+  {
+    "chapter": 10,
+    "file": "Pocket_Sudoku_Chapter_10_Source.zip",
+    "bytes": 4550,
+    "sha256": "d2b8ba863efcf13d52797f55e9a454d5da09313518d384ef731b2b04f90fabf7"
+  },
+  {
+    "chapter": 11,
+    "file": "Pocket_Sudoku_Chapter_11_Debugging_Lab.zip",
+    "bytes": 4300,
+    "sha256": "aadb6d6fb750960d4030a737490e8719f9219bf5761207b1c9458f97ae3f098c"
+  },
+  {
+    "chapter": 12,
+    "file": "Lavender_Lane_Chapter_12_Source.zip",
+    "bytes": 6185,
+    "sha256": "7505a08d2dbb7666a938b21a52bffae7c35406c67cb60249d3eaf96df17f140b"
+  },
+  {
+    "chapter": 13,
+    "file": "Paper_Harbor_Chapter_13_Source.zip",
+    "bytes": 5555,
+    "sha256": "b15ad3900f8ae21fd0ca0e89cc23eb914175c1bdabfb0452244baab5a9e1307f"
+  },
+  {
+    "chapter": 14,
+    "file": "Field_Notes_Chapter_14_Source.zip",
+    "bytes": 2685,
+    "sha256": "a03a62f5cfb254ed97782fa91004362d68f676fc535d141bfe3b0ad999dc252a"
+  },
+  {
+    "chapter": 15,
+    "file": "Maple_Desk_Chapter_15_Source.zip",
+    "bytes": 6720,
+    "sha256": "5e98ab26e8edc7b784bd88aa55b85dbcb21109e7449ebec8551163c13e78271e"
+  },
+  {
+    "chapter": 16,
+    "file": "One_Page_Tomorrow_Chapter_16_Production_Kit.zip",
+    "bytes": 125270,
+    "sha256": "e5c2cf55fda2f2ea3130a6f773db4086dd77b06f8e01da16a2efb9e8e3738c0f"
+  },
+  {
+    "chapter": 17,
+    "file": "One_Page_Tomorrow_Chapter_17_Motion_Lab.zip",
+    "bytes": 96878,
+    "sha256": "5db085bbba32e084d58dcdc827b2ac29909244829f7bbcfbc8c1930f7b092589"
+  },
+  {
+    "chapter": 18,
+    "file": "One_Page_Tomorrow_Chapter_18_Video_Lab.zip",
+    "bytes": 209488,
+    "sha256": "7021326f682fc210fbdf2856d8c402e80424c73632d5c603a3280cd9e8e9fc90"
+  },
+  {
+    "chapter": 19,
+    "file": "One_Page_Tomorrow_Chapter_19_Creative_Kit.zip",
+    "bytes": 547359,
+    "sha256": "9a63bc08807f00fd04817cc5ec95dda0bf8995508e5e6d17b38c5be4e0de412e"
+  },
+  {
+    "chapter": 20,
+    "file": "One_Page_Tomorrow_Chapter_20_Social_Kit.zip",
+    "bytes": 249236,
+    "sha256": "a4b31ba63df8002a625c7b1370b8b9349e841332463515af091f65c5aca2cf2c"
+  },
+  {
+    "chapter": 21,
+    "file": "Maple_Desk_Chapter_21_Office_Lab.zip",
+    "bytes": 8015,
+    "sha256": "b410180eb9b90c49a8f806b6ee7857167280fb43399abd09fa210aafc41fb7eb"
+  },
+  {
+    "chapter": 22,
+    "file": "Maple_Desk_Chapter_22_Agent_Lab.zip",
+    "bytes": 6382,
+    "sha256": "e0f5ab964ac65d0e3fff6e046d1521b450f1e9936420c806bbfeb35bb2b94292"
+  },
+  {
+    "chapter": 23,
+    "file": "Scope_Sheet_Chapter_23_Product_Lab.zip",
+    "bytes": 6037,
+    "sha256": "87595460ecc6e6e63469e8638c394452055e8df10a2c78c7bc6942d78c90617e"
+  },
+  {
+    "chapter": 24,
+    "file": "Scope_Sheet_Chapter_24_Sales_Lab.zip",
+    "bytes": 3805,
+    "sha256": "6baa98690727c1024b145b139dce9f98e22a6b8ff9ce58de990d2da42665f7b6"
+  },
+  {
+    "chapter": 25,
+    "file": "Chapter_25_90_Day_Workshop_Kit.zip",
+    "bytes": 2653,
+    "sha256": "57625e4d205208dd6ef2fa0739bf9c891fe38e6e211743cfb720b86f90b30097"
+  }
+]
